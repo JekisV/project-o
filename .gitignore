@@ -1,0 +1,14 @@
+### Example user template template
+### Example user template
+
+# IntelliJ project files
+.idea*
+**idea
+*.iml
+out
+gen
+.terraform/
+.terraform.lock.hcl
+key.json
+terraform.tfstate*
+terraform.tfstate

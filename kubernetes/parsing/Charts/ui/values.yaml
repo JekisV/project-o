@@ -1,0 +1,15 @@
+---
+service:
+  internalPort: 8000
+  externalPort: 8000
+
+image:
+  repository: registry.otus-jekisv.ru/jekisv/ui
+  tag: latest
+
+ingress:
+  class: nginx
+  host: prod.pages.otus-jekisv.ru
+
+mongoHost:
+mongoPort:
